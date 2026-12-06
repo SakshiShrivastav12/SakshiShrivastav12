@@ -1,85 +1,109 @@
-# Hey there 👋, I'm Sakshi!
+## Hey there 👋, I'm Sakshi!
 
-Glad to see you here!
+Glad you stopped by.
 
-I'm a Data Analyst & Quantitative Researcher from Mumbai, with a B.Tech in Computer Science & Engineering and a Master's in Public Administration (IGNOU, First Division in Year 1). I started out building MediStock, a pharmacy inventory and billing system for my final-year capstone in Jaipur — and realised pretty quickly that software which only tells you what *already* stocked out isn't very useful. That's what pulled me into statistics.
+I'm a Data Analyst and Quantitative Researcher based in Mumbai, India, working mostly with **Python, SQL, statsmodels, and SciPy**. My background sits between Computer Science (**B.Tech CSE**) and Public Policy (**MPA, Year 1**).
 
-These days I work mostly in Python and SQL on forecasting, survey analysis, and applied econometrics. I like messy, real-world data a lot more than clean textbook examples — skewed demand, suppressed survey cells, prices that were never randomised. My favourite part of a project is usually the bit where the first model doesn't work and I have to figure out why.
+I got pulled into statistics during my final-year B.Tech capstone, *MediStock*—a pharmacy inventory web app that only threw an alert once stock hit zero. It worked fine as software, but it had no way to plan for messy demand or late deliveries. Since then, I've focused on time-series forecasting, econometrics, simulation, and survey analysis—paying just as much attention to residual checks, calibration, and where models disagree as to the headline numbers.
 
-I'm currently preparing for M.Sc. in Statistics & Data Science applications (including MBZUAI) and Data Analyst / Quantitative Research roles in India and the UAE.
+When I'm not cleaning datasets or auditing my own notebooks, I'm usually reading about public policy, studying mathematical statistics, or writing up what actually broke in a project.
 
-Feel free to connect with me for all things stats, Python, or just to say hello! Let's build better, more honest data work together. 🌟
+Feel free to look around or say hello—always happy to talk data, statistics, or research!
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-shrivastavsakshi57.com-1F3A5F?style=flat-square&logo=googlechrome&logoColor=white)](https://shrivastavsakshi57.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Sakshi%20Shrivastav-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sakshi-shrivastav-182409273)
+[![Medium](https://img.shields.io/badge/Medium-@shrivastavsakshi57-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@shrivastavsakshi57)
+[![Email](https://img.shields.io/badge/Email-shrivastavsakshi57@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:shrivastavsakshi57@gmail.com)
 
 ---
 
-## Talking about Personal Stuff:
+### A bit about what I'm up to
 
-🛠 &nbsp; I'm currently working on: cleaning up my repos so every notebook actually re-runs, and prepping for my M.Sc. screening test
-🚀 &nbsp; I'm currently exploring: survival analysis, spatial econometrics, probabilistic forecasting, and causal inference for public health
-💬 &nbsp; Ask me anything here! Happy to talk Python, SQL, statsmodels, or why my longitudinal model came back null
-👾 &nbsp; Fun fact: A reorder formula that promised 99% service level but delivered 88.5% in simulation taught me more than most of my coursework
-📫 &nbsp; Reach me at: shrivastavsakshi57@gmail.com
+- 🛠 **Working with:** Python, SQL (SQLite / MySQL), statsmodels, SciPy, scikit-learn, and GeoPandas.
+- 🔭 **Currently refining:** Reproducible statistical pipelines across public health, supply chains, pricing, and survey data.
+- 🌱 **Currently studying:** Mathematical statistics, forecast calibration, Bayesian modeling, conformal prediction, and spatial methods.
+- 🎯 **Next step:** Applying to **M.Sc. in Statistics & Data Science** programs (including MBZUAI, UAE) and open to **Data Analyst / Quantitative Research** roles in India and the UAE.
+- 💬 **Ask me about:** Applied statistics, SQL analysis, NFHS data quirks, or why most p-values look nicer before you check the residuals.
+- 👾 **Fun fact:** A 95% prediction interval hitting 100% coverage isn't good news—it's usually just too wide to be useful.
+- 📫 **Reach me:** [shrivastavsakshi57@gmail.com](mailto:shrivastavsakshi57@gmail.com)
 
-> *"A significant p-value is not a causal answer."*
+### Things I enjoy
 
-## My Absolute Favorites:
+- 💻 Turning messy public datasets into clean, reproducible workflows.
+- 📰 Reading about public health policy, econometrics, and applied statistics.
+- ✍️ Writing plain-English breakdowns of statistical traps on [Medium](https://medium.com/@shrivastavsakshi57).
 
-📊 &nbsp; Data that doesn't fit the Gaussian assumption
-🗺️ &nbsp; Maps, spatial patterns, and district-level public health data
-📓 &nbsp; Reproducible notebooks I can actually re-run a month later
-✍️ &nbsp; Writing on Medium about what went wrong, not just what worked
-☕ &nbsp; Debugging a model at 1 AM that finally makes sense
+---
 
-## Languages and Tools:
+### 📊 Featured Projects
+
+| Project | Focus & Tools | Summary & Key Takeaways |
+| :--- | :--- | :--- |
+| **[District Development & Child Health (India)](https://github.com/SakshiShrivastav12/india-socioeconomic-public-health-causal-analysis)** | Public Health • Multivariate & Panel Stats <br> `NFHS-4/5` · `PCA` · `Clustering` · `Fixed Effects` | Analyzed **341 districts (21 states/UTs)** using PCA (3 PCs, 67.4% variance; KMO 0.778) and clustering (silhouette 0.19). State FE linked female literacy to lower stunting (`β = −0.266`, `R² = 0.568`), while a 262-district first-difference model using secondary schooling found no clear shift (`β ≈ −0.014`). |
+| **[Pharmaceutical Demand Forecasting & Inventory](https://github.com/SakshiShrivastav12/pharma-supply-chain-probabilistic-forecasting)** | Time Series • Simulation <br> `SQL` · `STL` · `SARIMA` · `Monte Carlo` | Follow-up to *MediStock* (`2,106` daily rows; `301` complete weeks). Compared SARIMA vs. seasonal naive (`R03`: +7.6% RMSE; `N02BE`: −36.2%), audited interval miscalibration (`100%` vs `82.7%`) and residual autocorrelation, and ran a 10,000-draw Monte Carlo lead-time demand simulation (classical 99% Normal ROP hit `88.5%` simulated service for `N02BE`). |
+| **[E-Commerce Price Elasticity & Experiment Planning](https://github.com/SakshiShrivastav12/ecommerce-price-elasticity-ab-testing)** | Econometrics • Experiment Sizing <br> `SQLite` · `Bootstrap` · `Log-Log OLS` · `HAC` | Analyzed **993,972 cleaned line items** (`121,063` SKU-weeks, `1,768` SKUs). Sized a future A/B test, audited mean vs. median price-regime rules (bulk-tier confounding), estimated pooled FE elasticity (`−1.51` total volume vs. `−1.16` holding orders fixed), and showed why an unadjusted `−2.10` unit jump at £2.00 fails causal RD assumptions. |
+| **[Digital Habits & Mental Wellbeing](https://github.com/SakshiShrivastav12/statistical-analysis-digital-habits-mental-wellbeing)** | Survey Statistics • Regression <br> `Cronbach's α` · `Kruskal-Wallis` · `OLS` · `Logit` | Built a non-overlapping 5-item distress score (`α = 0.80`, `N = 481`). Robust OLS (`R² = 0.450`) and secondary logit showed clear positive associations for social comparison (`OR = 1.75`) and restlessness (`OR = 1.43`), while daily hours remained inconclusive (`OR = 1.16`, 95% CI `[0.99, 1.36]`). |
+| **[MediStock — Pharmacy Inventory & Billing](https://github.com/SakshiShrivastav12/medistock-pharmacy-management-system-folder-and-run-powershell)** | B.Tech Capstone • Web & Databases <br> `PHP` · `MySQL` · `JavaScript` · `Bootstrap` | Full-stack pharmacy app with a 10-table relational database, 3-tier role-based access control, **FEFO** expiry-ordered invoicing, printable PDF receipts, and date-range reporting. |
+
+---
+
+### 🎓 Education
+
+- **Master of Public Administration (MPA)** — *IGNOU* (Year 1 completed, First Division)
+- **B.Tech in Computer Science & Engineering** — *Compucom Institute of Technology & Management, Jaipur (RTU)* (9.17 CGPA, 2024)
+
+---
+
+### 🧰 Languages, Tools & More *(click to expand)*
 
 <details>
-<summary><b>Click to expand</b></summary>
+<summary><strong>🛠️ Languages, Libraries & Statistical Toolkit</strong></summary>
 
-- **Languages:** Python, SQL, PHP, JavaScript
-- **Python stack:** Pandas, NumPy, SciPy, Statsmodels, Scikit-learn, GeoPandas, Matplotlib, Seaborn
-- **Databases:** MySQL / MariaDB, SQLite (window functions, CTEs, relational DDL)
-- **Tools:** Jupyter Notebook, Git & GitHub, VS Code, XAMPP, LaTeX
+<br>
+
+**Languages & Databases**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![LaTeX](https://img.shields.io/badge/LaTeX-008080?style=flat-square&logo=latex&logoColor=white)
+
+**Python Stack & Tools**  
+`NumPy` · `pandas` · `SciPy` · `statsmodels` · `scikit-learn` · `GeoPandas` · `Matplotlib` · `Seaborn` · `Plotly` · `RapidFuzz` · `JupyterLab` · `Git & GitHub`
+
+**Statistical & Analytical Methods**
+- **Inference & Experimentation:** Non-parametric tests (Mann–Whitney U, Kruskal–Wallis, Wilcoxon, Bonferroni / BH-FDR), power analysis, cluster & non-parametric bootstrapping, Cronbach's α
+- **Regression & Econometrics:** OLS & fixed effects, first-difference panels, logistic regression (odds ratios), log-log demand models, HC3 / cluster-robust / Newey–West HAC standard errors, Breusch–Pagan & VIF diagnostics, propensity-score & threshold validity checks
+- **Time Series & Simulation:** STL decomposition, ADF & KPSS unit-root tests, SARIMA with prediction intervals, rolling-origin cross-validation, Ljung–Box & Jarque–Bera diagnostics, Monte Carlo simulation
+- **Multivariate & Spatial:** PCA (Bartlett, KMO), K-Means & Ward hierarchical clustering, geospatial harmonization & choropleth mapping
 
 </details>
 
-## Projects and Dev Stuffs:
-
-⚡ &nbsp; **District Development & Child Health in India (NFHS-4/5)** — PCA development index, spatial clustering, and state fixed-effects regression across 341 district records. The cross-sectional association was strong; my first-difference check was null. I reported both.
-→ https://github.com/SakshiShrivastav12/india-socioeconomic-public-health-causal-analysis
-
-⚡ &nbsp; **Pharmaceutical Supply Chain Forecasting** — SARIMA with prediction intervals + 10,000-cycle Monte Carlo safety-stock simulation. Intervals were miscalibrated in both directions (too wide for analgesics, too narrow for respiratory). The Normal reorder formula delivered 88.5% instead of the 99% it targeted, under my simulation assumptions.
-→ https://github.com/SakshiShrivastav12/pharma-supply-chain-probabilistic-forecasting
-
-⚡ &nbsp; **E-Commerce Pricing: Elasticity & Experiment Planning** — 993,972 cleaned line items from Online Retail II. Log-log elasticity with wide SKU-level confidence intervals, power planning for a *future* randomised experiment, and an exploratory £2.00 threshold check (not a causal RD — different products sit on each side).
-→ https://github.com/SakshiShrivastav12/ecommerce-price-elasticity-ab-testing
-
-⚡ &nbsp; **Digital Habits & Mental Wellbeing** — N = 481 survey. Screen time was associated with distress bivariately, but attenuated after controlling for social comparison, restlessness, and purposeless use. Cross-sectional data, so no causal claim — and the sample was 60% university students.
-→ https://github.com/SakshiShrivastav12/statistical-analysis-digital-habits-mental-wellbeing
-
-⚡ &nbsp; **MediStock — Pharmacy Inventory & Billing System** — My B.Tech capstone. PHP + MySQL, 10-table schema, FEFO batch dispensing, role-based access. Where this whole journey started.
-→ https://github.com/SakshiShrivastav12/medistock-pharmacy-management-system-folder-and-run-powershell
-
-![Sakshi's GitHub stats](https://github-readme-stats.vercel.app/api?username=SakshiShrivastav12&show_icons=true&locale=en)
-![Sakshi's GitHub streak](https://streak-stats.demolab.com?user=SakshiShrivastav12&locale=en)
-
-## ⚙️ Things I Use to Get Stuff Done
-
 <details>
-<summary><b>Click to expand</b></summary>
+<summary><strong>⚡ GitHub Stats & Activity</strong></summary>
 
-- **OS:** Windows (PowerShell)
-- **Code Editor:** VS Code
-- **Notebooks:** Jupyter Notebook
-- **Local server:** XAMPP (Apache + MariaDB) — for MediStock
-- **To stay updated:** Medium, LinkedIn, and reading other people's honest project write-ups
+<br>
+
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=SakshiShrivastav12&show_icons=true&theme=slateorange&hide_border=true" alt="Sakshi's GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SakshiShrivastav12&layout=compact&theme=slateorange&hide_border=true" alt="Top Languages" height="165" />
+</p>
+<p align="left">
+  <img src="https://streak-stats.demolab.com?user=SakshiShrivastav12&theme=slateorange&hide_border=true" alt="GitHub Streak" height="165" />
+</p>
 
 </details>
 
-## 📫 Connect With Me
+<details>
+<summary><strong>⚙️ Things I use to get stuff done</strong></summary>
 
-- **GitHub:** [@SakshiShrivastav12](https://github.com/SakshiShrivastav12)
-- **LinkedIn:** [sakshi-shrivastav-182409273e](https://www.linkedin.com/in/sakshi-shrivastav-182409273e)
-- **Medium:** [@shrivastavsakshi57](https://medium.com/@shrivastavsakshi57)
-- **Portfolio:** [shrivastavsakshi57.com](https://shrivastavsakshi57.com)
-- **Email:** shrivastavsakshi57@gmail.com
-- **Location:** Mumbai, Maharashtra, India
+<br>
+
+- **OS:** Windows 11 
+- **Editor & Notebooks:** VS Code, JupyterLab
+- **Terminal:** Windows PowerShell
+- **Databases:** SQLite, MySQL / phpMyAdmin (XAMPP)
+- **Notes & Writing:** Markdown, LaTeX, Notion 
+
+</details>
