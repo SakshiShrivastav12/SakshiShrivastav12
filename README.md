@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://github.com/SakshiShrivastav12"><img src="https://img.shields.io/badge/GitHub-100000?style=flat-square&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://www.linkedin.com/in/sakshi-shrivastav-182409273e"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/sakshi-shrivastav-182409273"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://medium.com/@shrivastavsakshi57"><img src="https://img.shields.io/badge/Medium-12100A?style=flat-square&logo=medium&logoColor=white" alt="Medium"></a>
   <a href="https://shrivastavsakshi57.com"><img src="https://img.shields.io/badge/Portfolio-FF5722?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
 </p>
